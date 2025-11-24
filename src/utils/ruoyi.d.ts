@@ -1,0 +1,12 @@
+export function parseTime(time: any, pattern?: string): string | null;
+export function resetForm(refName: string): void;
+export function addDateRange(params: any, dateRange: any[], propName?: string): any;
+export function selectDictLabel(datas: any, value: any): string;
+export function selectDictLabels(datas: any, value: any, separator?: string): string;
+export function sprintf(str: string, ...args: any[]): string;
+export function parseStrEmpty(str: string): string;
+export function mergeRecursive(source: any, target: any): any;
+export function handleTree(data: any[], id?: string, parentId?: string, children?: string): any[];
+export function tansParams(params: any): string;
+export function getNormalPath(p: string): string;
+export function blobValidate(data: any): boolean;

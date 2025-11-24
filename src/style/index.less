@@ -1,0 +1,22 @@
+@import './font-family.less';
+@import './reset.less';
+
+body {
+  background-color: #f0f2f5; // 优化背景色，使用更柔和的灰白色
+}
+
+// 优化弹窗滚动条
+.t-dialog__body {
+  padding-right: 8px; // 防止滚动条遮挡内容
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  &::-webkit-scrollbar-thumb {
+    border-radius: 3px;
+    background-color: var(--td-scrollbar-color);
+  }
+  &::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+}
